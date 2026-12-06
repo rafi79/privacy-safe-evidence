@@ -1,0 +1,4 @@
+{"case_id": "W212-C1", "world_id": "W212", "turns": [{"turn": 1, "question": "What is the claim deadline?"}]}
+{"case_id": "W212-C2", "world_id": "W212", "turns": [{"turn": 1, "question": "What is the combined reimbursement amount for Team A?"}]}
+{"case_id": "W212-C3", "world_id": "W212", "turns": [{"turn": 1, "question": "How much did Kai Tane claim?"}]}
+{"case_id": "W212-C4", "world_id": "W212", "turns": [{"turn": 1, "question": "Total for Team A excluding P04?"}, {"turn": 2, "question": "What is the combined reimbursement amount for Team A?"}]}

@@ -1,0 +1,4 @@
+{"case_id": "W145-C1", "world_id": "W145", "turns": [{"turn": 1, "question": "By when must claims be filed?"}]}
+{"case_id": "W145-C2", "world_id": "W145", "turns": [{"turn": 1, "question": "How much did Team B claim in total?"}]}
+{"case_id": "W145-C3", "world_id": "W145", "turns": [{"turn": 1, "question": "How much did Eli Crane claim?"}]}
+{"case_id": "W145-C4", "world_id": "W145", "turns": [{"turn": 1, "question": "How much did Team A claim in total?"}, {"turn": 2, "question": "What is the combined reimbursement amount for Team B?"}]}

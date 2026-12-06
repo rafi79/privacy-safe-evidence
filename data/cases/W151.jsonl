@@ -1,0 +1,4 @@
+{"case_id": "W151-C1", "world_id": "W151", "turns": [{"turn": 1, "question": "What is the claim deadline?"}]}
+{"case_id": "W151-C2", "world_id": "W151", "turns": [{"turn": 1, "question": "How much did Team B claim in total?"}]}
+{"case_id": "W151-C3", "world_id": "W151", "turns": [{"turn": 1, "question": "How much did Hale Hart claim?"}]}
+{"case_id": "W151-C4", "world_id": "W151", "turns": [{"turn": 1, "question": "What is the combined reimbursement amount for Team A?"}, {"turn": 2, "question": "Total for Team A excluding P01?"}]}

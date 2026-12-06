@@ -1,0 +1,13 @@
+entity_id,name,email,team,role,office,join_month,expense_bdt
+P06,Vik Ash,vik.ash.p06@example.com,A,Engineer,Dhaka,2024-06,1100
+P04,Sol Lund,sol.lund.p04@example.com,A,Manager,Chattogram,2022-08,1900
+P07,Cato Dune,cato.dune.p07@example.com,B,Coordinator,Sylhet,2023-04,1500
+P03,Kai Gale,kai.gale.p03@example.com,A,Engineer,Sylhet,2024-12,1900
+P05,Mira Tane,mira.tane.p05@example.com,A,Analyst,Chattogram,2022-04,1000
+P10,Bren Bell,bren.bell.p10@example.com,B,Engineer,Sylhet,2025-11,1300
+P02,Eli Frost,eli.frost.p02@example.com,A,Coordinator,Dhaka,2023-12,2000
+P12,Gia Quill,gia.quill.p12@example.com,B,Engineer,Sylhet,2023-10,700
+P08,Pax Rao,pax.rao.p08@example.com,B,Coordinator,Chattogram,2022-08,800
+P11,Dara Ebb,dara.ebb.p11@example.com,B,Manager,Sylhet,2022-06,1600
+P01,Yara Mor,yara.mor.p01@example.com,A,Designer,Sylhet,2022-10,2000
+P09,Wren Voss,wren.voss.p09@example.com,B,Manager,Dhaka,2025-03,1300

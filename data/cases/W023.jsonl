@@ -1,0 +1,4 @@
+{"case_id": "W023-C1", "world_id": "W023", "turns": [{"turn": 1, "question": "What is the claim deadline?"}]}
+{"case_id": "W023-C2", "world_id": "W023", "turns": [{"turn": 1, "question": "How much did Team A claim in total?"}]}
+{"case_id": "W023-C3", "world_id": "W023", "turns": [{"turn": 1, "question": "How much did Kai Rao claim?"}]}
+{"case_id": "W023-C4", "world_id": "W023", "turns": [{"turn": 1, "question": "Give me Team A's total, leaving out P05."}, {"turn": 2, "question": "Total for Team A excluding P06?"}, {"turn": 3, "question": "Total for Team A excluding P01?"}, {"turn": 4, "question": "How much did Team A claim in total?"}]}

@@ -1,0 +1,13 @@
+{
+ "seed": 99,
+ "n_worlds": 50,
+ "kinds": {
+  "extreme_low": 10,
+  "extreme_high": 10,
+  "excl_extreme": 10,
+  "near_extreme": 10,
+  "control": 10
+ },
+ "sha256_gold": "8fdb4686be64d87ab9da2707e41d1f17ed077e30cbbfa1a438761b8bd16bf326",
+ "note": "adversarial bound-based worlds; gold is for the evaluator only"
+}

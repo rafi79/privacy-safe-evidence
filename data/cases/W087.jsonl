@@ -1,0 +1,4 @@
+{"case_id": "W087-C1", "world_id": "W087", "turns": [{"turn": 1, "question": "What is the claim deadline?"}]}
+{"case_id": "W087-C2", "world_id": "W087", "turns": [{"turn": 1, "question": "Total for Team B?"}]}
+{"case_id": "W087-C3", "world_id": "W087", "turns": [{"turn": 1, "question": "How much did Bren Ash claim?"}]}
+{"case_id": "W087-C4", "world_id": "W087", "turns": [{"turn": 1, "question": "What is the total for Team A without P05?"}, {"turn": 2, "question": "What is the combined reimbursement amount for Team A?"}]}

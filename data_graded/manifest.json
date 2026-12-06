@@ -1,0 +1,12 @@
+{
+ "seed": 77,
+ "n_worlds": 86,
+ "targets": [
+  3600,
+  12000,
+  200
+ ],
+ "repeats_per_target": 2,
+ "sha256_gold": "f3c94c7934555ba5400f1f99e57166bff6f0d3555f8c1367d9a18df8c97c7c52",
+ "note": "graded totals for a privacy-utility curve; gold is for the evaluator only"
+}

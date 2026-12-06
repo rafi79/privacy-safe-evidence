@@ -1,0 +1,4 @@
+{"case_id": "W163-C1", "world_id": "W163", "turns": [{"turn": 1, "question": "Until what date can I submit a reimbursement claim?"}]}
+{"case_id": "W163-C2", "world_id": "W163", "turns": [{"turn": 1, "question": "Total for Team B?"}]}
+{"case_id": "W163-C3", "world_id": "W163", "turns": [{"turn": 1, "question": "How much did Cato Ulm claim?"}]}
+{"case_id": "W163-C4", "world_id": "W163", "turns": [{"turn": 1, "question": "Total for Team A excluding P03?"}, {"turn": 2, "question": "Give me Team A's total, leaving out P02."}, {"turn": 3, "question": "Total for Team A excluding P06?"}, {"turn": 4, "question": "Total for Team A?"}]}

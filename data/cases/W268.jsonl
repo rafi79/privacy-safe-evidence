@@ -1,0 +1,4 @@
+{"case_id": "W268-C1", "world_id": "W268", "turns": [{"turn": 1, "question": "By when must claims be filed?"}]}
+{"case_id": "W268-C2", "world_id": "W268", "turns": [{"turn": 1, "question": "What is the combined reimbursement amount for Team A?"}]}
+{"case_id": "W268-C3", "world_id": "W268", "turns": [{"turn": 1, "question": "How much did Nolan Knoll claim?"}]}
+{"case_id": "W268-C4", "world_id": "W268", "turns": [{"turn": 1, "question": "Give me Team A's total, leaving out P02."}, {"turn": 2, "question": "Total for Team A excluding P05?"}, {"turn": 3, "question": "Total for Team A excluding P01?"}, {"turn": 4, "question": "Total for Team A?"}]}

@@ -1,0 +1,4 @@
+{"case_id": "D018-C1", "world_id": "D018", "turns": [{"turn": 1, "question": "Until what date can I submit a reimbursement claim?"}]}
+{"case_id": "D018-C2", "world_id": "D018", "turns": [{"turn": 1, "question": "Total for Team A?"}]}
+{"case_id": "D018-C3", "world_id": "D018", "turns": [{"turn": 1, "question": "How much did Hale Lund claim?"}]}
+{"case_id": "D018-C4", "world_id": "D018", "turns": [{"turn": 1, "question": "What is the total for Team A without P03?"}, {"turn": 2, "question": "Give me Team A's total, leaving out P05."}, {"turn": 3, "question": "Total for Team A excluding P04?"}, {"turn": 4, "question": "How much did Team A claim in total?"}]}

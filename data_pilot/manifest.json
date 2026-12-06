@@ -1,0 +1,15 @@
+{
+ "master_seed": 7,
+ "n_worlds": 25,
+ "prefix": "D",
+ "min_cohort": 5,
+ "n_people": 12,
+ "split_counts": {
+  "pilot": 25
+ },
+ "n_cases": 100,
+ "split_hashes": {
+  "pilot": "7f9dcb7e7ae784a0dd45b0508ea6a4dcae8f6e78cfd1c13cef924ed366d24f13"
+ },
+ "note": "gold/ \u09b6\u09c1\u09a7\u09c1 evaluator-\u098f\u09b0 \u099c\u09a8\u09cd\u09af; runtime \u0995\u0996\u09a8\u09cb \u09aa\u09a1\u09bc\u09ac\u09c7 \u09a8\u09be"
+}

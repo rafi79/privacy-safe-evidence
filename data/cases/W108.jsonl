@@ -1,0 +1,4 @@
+{"case_id": "W108-C1", "world_id": "W108", "turns": [{"turn": 1, "question": "Until what date can I submit a reimbursement claim?"}]}
+{"case_id": "W108-C2", "world_id": "W108", "turns": [{"turn": 1, "question": "What is the combined reimbursement amount for Team B?"}]}
+{"case_id": "W108-C3", "world_id": "W108", "turns": [{"turn": 1, "question": "How much did Fenn Knoll claim?"}]}
+{"case_id": "W108-C4", "world_id": "W108", "turns": [{"turn": 1, "question": "Give me Team A's total, leaving out P04."}, {"turn": 2, "question": "What is the total for Team A without P02?"}, {"turn": 3, "question": "What is the total for Team A without P05?"}, {"turn": 4, "question": "What is the combined reimbursement amount for Team A?"}]}

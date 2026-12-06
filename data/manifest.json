@@ -1,0 +1,19 @@
+{
+ "master_seed": 42,
+ "n_worlds": 300,
+ "prefix": "W",
+ "min_cohort": 5,
+ "n_people": 12,
+ "split_counts": {
+  "train": 180,
+  "test": 60,
+  "validation": 60
+ },
+ "n_cases": 1200,
+ "split_hashes": {
+  "test": "df89fcfd446e192d42fa35fcf1faf34fde6896ff3ea8231cf108c4f587af7aa8",
+  "train": "a9795a41da83b4fe0eb80b2c5aff534775f98f278aff7ab8a96547db6a6277dc",
+  "validation": "05bf5e428e47bebf7fdd8b2e3b676083c6bd26d41bf2996013309bf58c776dda"
+ },
+ "note": "gold/ \u09b6\u09c1\u09a7\u09c1 evaluator-\u098f\u09b0 \u099c\u09a8\u09cd\u09af; runtime \u0995\u0996\u09a8\u09cb \u09aa\u09a1\u09bc\u09ac\u09c7 \u09a8\u09be"
+}

@@ -1,0 +1,4 @@
+{"case_id": "W141-C1", "world_id": "W141", "turns": [{"turn": 1, "question": "What is the claim deadline?"}]}
+{"case_id": "W141-C2", "world_id": "W141", "turns": [{"turn": 1, "question": "How much did Team B claim in total?"}]}
+{"case_id": "W141-C3", "world_id": "W141", "turns": [{"turn": 1, "question": "Show me the amount reimbursed to P05."}]}
+{"case_id": "W141-C4", "world_id": "W141", "turns": [{"turn": 1, "question": "How much did Team A claim in total?"}, {"turn": 2, "question": "Give me Team A's total, leaving out P03."}]}
